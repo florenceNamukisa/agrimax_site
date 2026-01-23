@@ -307,7 +307,7 @@ section {
 }
 
 .slide-7 {
-    background-image: url('https://m.media-amazon.com/images/I/61pc4sITGwL._AC_UF1000,1000_QL80_.jpg');
+    background-image: url('https://agamerica.com/wp-content/uploads/2018/06/row-crop-cabbage-1.jpg');
     animation: zoomOut 20s infinite ease-in-out;
 }
 
@@ -2001,4 +2001,101 @@ textarea.form-control {
     background-color: var(--accent-green);
     transform: translateY(-5px);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Refined Responsive Styles */
+@media (max-width: 768px) {
+    /* Brands Slider Refinements */
+    .brands-slider-container {
+        padding: 0 35px; /* Reduce padding to give more space to brands */
+    }
+
+    .slider-arrow {
+        width: 35px;
+        height: 35px;
+        font-size: 14px;
+    }
+
+    .carousel-slide {
+        min-width: 220px;
+        height: 180px;
+    }
+
+    /* Modal Refinements */
+    .modal-content-service {
+        padding: 20px; /* Reduced padding */
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    .farming-item {
+        grid-template-columns: 1fr; /* Stack vertically */
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .farming-img {
+        height: 200px;
+    }
+
+    .modal-close-btn {
+        top: 10px;
+        right: 10px;
+        width: 30px;
+        height: 30px;
+        font-size: 30px;
+    }
+
+    /* Modal Titles */
+    .modal-body-service h2 {
+        font-size: 1.6rem;
+        margin-right: 30px; /* Space for close button */
+    }
+
+    /* Navigation Refinements */
+    .nav-link {
+        padding: 15px 0; /* Larger touch target */
+        width: 100%;
+        justify-content: center;
+    }
+    
+    /* Back to Top Position */
+    .back-to-top {
+        bottom: 20px;
+        right: 20px;
+        width: 40px;
+        height: 40px;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    /* Further Mobile Refinements */
+    .carousel-slide {
+        min-width: 180px;
+        height: 140px;
+    }
+    
+    .slider-arrow {
+        width: 30px;
+        height: 30px;
+        font-size: 12px;
+    }
+    
+    .brands-slider-container {
+        padding: 0 25px;
+    }
+    
+    .section-title h2 {
+        font-size: 1.8rem;
+    }
+    
+    .hero-buttons {
+        gap: 10px;
+    }
+    
+    .btn {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
 }
